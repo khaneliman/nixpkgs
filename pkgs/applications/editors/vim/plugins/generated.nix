@@ -2351,6 +2351,20 @@ final: prev: {
     meta.hydraPlatforms = [ ];
   };
 
+  canola-nvim = buildVimPlugin {
+    pname = "canola.nvim";
+    version = "0.1.0";
+    src = fetchFromGitHub {
+      owner = "barrettruth";
+      repo = "canola.nvim";
+      tag = "v0.1.0";
+      hash = "sha256-6A4WpRtGFm9DUaCFVnT8XkCoY0lF1itUcsEu7cOXbfo=";
+    };
+    meta.homepage = "https://github.com/barrettruth/canola.nvim/";
+    meta.license = getLicenseFromSpdxId "MIT";
+    meta.hydraPlatforms = [ ];
+  };
+
   carderne-pi-nvim = buildVimPlugin {
     pname = "carderne-pi-nvim";
     version = "0.2.7";

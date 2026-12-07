@@ -477,6 +477,13 @@ assertNoAdditions {
     };
   });
 
+  canola-nvim = super.canola-nvim.overrideAttrs (old: {
+    meta = old.meta // {
+      description = "Refined oil.nvim";
+      maintainers = with lib.maintainers; [ saadndm ];
+    };
+  });
+
   catppuccin-nvim = super.catppuccin-nvim.overrideAttrs {
     nvimSkipModules = [
       "catppuccin.groups.integrations.noice"

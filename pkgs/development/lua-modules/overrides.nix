@@ -1429,5 +1429,6 @@ in
   # keep-sorted end
 }
 // lib.optionalAttrs config.allowAliases {
+  canola-nvim = throw "canola-nvim was removed from LuaRocks and luaPackages; use vimPlugins.canola-nvim instead"; # added 2026-12-07
   lrexlib-pcre = throw "lrexlib-pcre was removed as the PCRE library is end-of-life"; # added 2026-08-03
 }
