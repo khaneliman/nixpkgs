@@ -69,7 +69,7 @@ class VimEditor(nixpkgs_plugin_update.Editor):
         )
 
         GET_PLUGINS_LUA = """
-        with import <localpkgs> {};
+        with import <localpkgs> { config.allowAliases = false; };
         lib.attrNames lua51Packages"""
         log.debug("Loading list of lua plugins...")
         luaPlugins = run_nix_expr(GET_PLUGINS_LUA, self.nixpkgs, timeout=30)
